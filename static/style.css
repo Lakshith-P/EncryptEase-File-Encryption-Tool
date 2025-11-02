@@ -1,0 +1,141 @@
+/* General Page Styling */
+body {
+  background: radial-gradient(circle at top, #001f3f, #00132b);
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  color: #fff;
+  text-align: center;
+}
+
+/* Navbar Section */
+.navbar {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 40px;
+  border-bottom: 2px solid #0d6efd;
+}
+
+.navbar h2 {
+  font-size: 1.4rem;
+  color: #00bfff;
+}
+
+.logo, .logo-right {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+}
+
+/* Main Container */
+.container {
+  margin-top: 80px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0px 4px 30px rgba(0, 255, 255, 0.3);
+}
+
+/* Headings */
+.container h1 {
+  color: #00c3ff;
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.container p {
+  color: #a9c9ff;
+  font-size: 1rem;
+  margin-bottom: 30px;
+}
+
+/* Card Sections */
+.card {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  padding: 20px;
+  margin: 20px 0;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.03);
+  box-shadow: 0px 0px 15px rgba(0, 255, 255, 0.6);
+}
+
+/* File Input & Buttons */
+input[type="file"] {
+  margin: 15px 0;
+  padding: 8px;
+  background: #e8f0ff;
+  border-radius: 8px;
+  width: 90%;
+  border: none;
+}
+
+button {
+  background: linear-gradient(90deg, #007bff, #00c3ff);
+  border: none;
+  color: white;
+  padding: 10px 25px;
+  border-radius: 25px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: linear-gradient(90deg, #00c3ff, #007bff);
+  box-shadow: 0 0 15px #00c3ff;
+}
+
+.decrypt-btn {
+  background: linear-gradient(90deg, #ff4b2b, #ff416c);
+}
+
+.decrypt-btn:hover {
+  background: linear-gradient(90deg, #ff416c, #ff4b2b);
+  box-shadow: 0 0 15px #ff4b2b;
+}
+
+/* Footer */
+footer {
+  margin-top: 60px;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 15px;
+  font-size: 0.9rem;
+  border-top: 1px solid #00c3ff;
+  color: #a9c9ff;
+}
+/* Custom File Upload Button */
+.custom-file-upload {
+  background: #00c3ff;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 25px;
+  cursor: pointer;
+  display: inline-block;
+  margin-top: 10px;
+  transition: 0.3s;
+}
+
+.custom-file-upload:hover {
+  background: #007bff;
+}
+
+input[type="file"] {
+  display: none;
+}
+
+/* File name text */
+.file-name {
+  color: #a9c9ff;
+  font-size: 0.9rem;
+  margin-top: 5px;
+  font-style: italic;
+}

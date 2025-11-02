@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>🔐 EncryptEase – Secure File Encryption</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="navbar">
+    <img src="https://www.lpu.in/authenticate/lpu%20logo.png" alt="LPU Logo" class="logo">
+    <h2>EncryptEase – Secure File Encryption</h2>
+    <img src="https://www.edtechreview.in/wp-content/uploads/bytexl-launches-nimbus-909x487.webp" alt="Bytexl Logo" class="logo-right">
+  </div>
+
+  <div class="container">
+    <h1>🔐 EncryptEase </h1>
+    <p>Encrypt and Decrypt your files securely using AES-based encryption.</p>
+
+    <!-- Encryption Card -->
+    <div class="card">
+      <form action="/encrypt" method="POST" enctype="multipart/form-data">
+        <h3>🧩 Encrypt File</h3>
+        <label class="custom-file-upload">
+          <input type="file" name="file" id="encryptFile" required>
+          Choose File
+        </label>
+        <p id="encryptFileName" class="file-name"></p>
+        <button type="submit">Encrypt 🔒</button>
+      </form>
+    </div>
+
+    <!-- Decryption Card -->
+    <div class="card">
+      <form action="/decrypt" method="POST" enctype="multipart/form-data">
+        <h3>🔓 Decrypt File</h3>
+        <label class="custom-file-upload">
+          <input type="file" name="file" id="decryptFile" required>
+          Choose File
+        </label>
+        <p id="decryptFileName" class="file-name"></p>
+        <button type="submit" class="decrypt-btn">Decrypt 🔓</button>
+      </form>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 EncryptEase | Developed by <b>Your Name</b> | Flask + Nimbus + Cryptography</p>
+  </footer>
+
+  <!-- ✅ JavaScript to Show File Name -->
+  <script>
+    const encryptInput = document.getElementById('encryptFile');
+    const decryptInput = document.getElementById('decryptFile');
+    const encryptLabel = document.getElementById('encryptFileName');
+    const decryptLabel = document.getElementById('decryptFileName');
+
+    encryptInput.addEventListener('change', function() {
+      encryptLabel.textContent = this.files.length > 0 ? this.files[0].name : '';
+    });
+
+    decryptInput.addEventListener('change', function() {
+      decryptLabel.textContent = this.files.length > 0 ? this.files[0].name : '';
+    });
+  </script>
+</body>
+</html>
